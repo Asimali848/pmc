@@ -49,6 +49,8 @@ ALLOWED_HOSTS = [
     "pmc-455533753adc.herokuapp.com",
     "painmanagementclinic.net",
     "webapp.painmanagementclinic.net",
+    "pmc-bice.vercel.app",
+    ".vercel.app",
 ]
 
 AUTH_USER_MODEL = "accounts.UserProfile"
